@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Student Enrollment Form</title>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script src="https://login2explore.com/jpdb/resources/js/0.0.4/jpdb-commons.js"></script>
+
+    <script src="student.js"></script>
+  </head>
+
+  <body>
+    <h2>Student Enrollment Form</h2>
+
+    <form id="studentForm">
+      Roll No (Primary Key): <br />
+      <input type="text" id="rollNo" />
+      <button type="button" onclick="checkRollNo()">Check</button>
+      <br /><br />
+
+      Full Name: <br />
+      <input type="text" id="fullName" disabled /><br /><br />
+
+      Class: <br />
+      <input type="text" id="class" disabled /><br /><br />
+
+      Birth Date: <br />
+      <input type="date" id="birthDate" disabled /><br /><br />
+
+      Address: <br />
+      <input type="text" id="address" disabled /><br /><br />
+
+      Enrollment Date: <br />
+      <input type="date" id="enrollmentDate" disabled /><br /><br />
+
+      <button type="button" id="saveBtn" disabled onclick="saveData()">
+        Save
+      </button>
+      <button type="button" id="updateBtn" disabled onclick="updateData()">
+        Update
+      </button>
+      <button type="button" id="resetBtn" disabled onclick="resetForm()">
+        Reset
+      </button>
+    </form>
+  </body>
+</html>
